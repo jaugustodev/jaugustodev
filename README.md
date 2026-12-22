@@ -24,7 +24,7 @@ I build AI agents on top of that experience. Most of the time spent on an incide
 
 Open-source AI agent for incident root cause analysis. Point it at a time window and it reads your metrics, traces and logs through the Grafana MCP server, compares them with similar past incidents from your post-mortems, and replies with the probable cause, the evidence behind it and a suggested fix. Read-only by design: it explains, you decide. Works with any LLM through OpenRouter.
 
-`TypeScript · LangGraph.js · RAG · Neo4j · MCP · OpenTelemetry · Grafana LGTM · Docker`
+`TypeScript · LangGraph.js · RAG · PgVector · MCP · OpenTelemetry · Grafana LGTM · Docker`
 
 ![Status](https://img.shields.io/badge/status-in%20active%20development-informational?style=flat&color=2bbc8a)
 ![License](https://img.shields.io/badge/license-MIT-informational?style=flat&color=2bbc8a)
